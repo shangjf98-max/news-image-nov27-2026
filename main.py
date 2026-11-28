@@ -1041,7 +1041,7 @@ def tag_line(cv, x, y, place, tag, right_x):
     colors = {"CONFIRMED": (46, 125, 50), "OFFICIAL": (20, 38, 78),
               "REPORTED": (160, 110, 20), "CLAIM": (178, 39, 30)}
     tw = text_width(tag, 8, 0.12) + 9
-    pill(cv, right_x - tw, y - 8.5, tag, colors.get(tag, GREY), size=8)
+    pill(cv, right_x - tw - 2, y - 8.5, tag, colors.get(tag, GREY), size=8)
 
 # ---------------------------------------------------------------- build
 GLYPH["\u2212"] = GLYPH["-"]  # minus sign draws as hyphen
